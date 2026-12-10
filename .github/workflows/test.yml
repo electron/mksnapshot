@@ -33,6 +33,7 @@ jobs:
         os:
           - macos-latest
           - ubuntu-latest
+          - ubuntu-26.04-arm
           - windows-latest
     runs-on: "${{ matrix.os }}"
     steps:
